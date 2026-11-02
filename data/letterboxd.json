@@ -1,10 +1,17 @@
 [
   {
+    "title": "Nuremberg",
+    "link": "https://letterboxd.com/gianvittorio/film/nuremberg-2025/",
+    "watchDate": "2026-11-01T00:00:00.000Z",
+    "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/0/9/8/7/8/2/1098782-nuremberg-2025-0-600-0-900-crop.jpg?v=954f98ffb4",
+    "rating": 1.5
+  },
+  {
     "title": "You Can See Everything",
     "link": "https://letterboxd.com/gianvittorio/film/you-can-see-everything/",
     "watchDate": "2026-10-28T00:00:00.000Z",
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74",
-    "rating": 2
+    "rating": 2.5
   },
   {
     "title": "Fjord",
@@ -75,12 +82,5 @@
     "watchDate": "2026-09-18T00:00:00.000Z",
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/4/5/1/8/8/0/1451880-the-musical-2026-0-600-0-900-crop.jpg?v=3ec3c1ce36",
     "rating": 5
-  },
-  {
-    "title": "Turning Point: Generation 9/11",
-    "link": "https://letterboxd.com/gianvittorio/film/turning-point-generation-9-11/",
-    "watchDate": "2026-09-13T00:00:00.000Z",
-    "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/6/1/7/4/2/6/1617426-turning-point-generation-9-11-0-600-0-900-crop.jpg?v=2729f64c43",
-    "rating": 4
   }
 ]
