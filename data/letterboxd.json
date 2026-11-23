@@ -1,5 +1,12 @@
 [
   {
+    "title": "Wild Horse Nine",
+    "link": "https://letterboxd.com/gianvittorio/film/wild-horse-nine/",
+    "watchDate": "2026-11-22T00:00:00.000Z",
+    "posterUrl": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-600-0-900-crop.jpg?v=eade7a541c",
+    "rating": 4
+  },
+  {
     "title": "Nuremberg",
     "link": "https://letterboxd.com/gianvittorio/film/nuremberg-2025/",
     "watchDate": "2026-11-01T00:00:00.000Z",
@@ -75,12 +82,5 @@
     "watchDate": "2026-10-01T00:00:00.000Z",
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/3/6/9/2/1/1/1369211-unabomber-2026-0-600-0-900-crop.jpg?v=8b88a65b3a",
     "rating": 2
-  },
-  {
-    "title": "The Musical",
-    "link": "https://letterboxd.com/gianvittorio/film/the-musical-2026/1/",
-    "watchDate": "2026-09-18T00:00:00.000Z",
-    "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/4/5/1/8/8/0/1451880-the-musical-2026-0-600-0-900-crop.jpg?v=3ec3c1ce36",
-    "rating": 5
   }
 ]
