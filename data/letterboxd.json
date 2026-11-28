@@ -1,10 +1,24 @@
 [
   {
+    "title": "Climax",
+    "link": "https://letterboxd.com/gianvittorio/film/climax-2018/1/",
+    "watchDate": "2026-11-27T00:00:00.000Z",
+    "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/3/6/8/7/3/436873-climax-0-600-0-900-crop.jpg?v=b3003b4908",
+    "rating": 4
+  },
+  {
+    "title": "Kedi",
+    "link": "https://letterboxd.com/gianvittorio/film/kedi-2016/",
+    "watchDate": "2026-11-27T00:00:00.000Z",
+    "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/2/6/5/6/5/326565-kedi-0-600-0-900-crop.jpg?v=6f26cdd991",
+    "rating": 2.5
+  },
+  {
     "title": "Musk",
     "link": "https://letterboxd.com/gianvittorio/film/musk-2026/",
     "watchDate": "2026-11-26T00:00:00.000Z",
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/9/8/8/3/5/5/988355-musk-2026-0-600-0-900-crop.jpg?v=88e21d42e2",
-    "rating": 4
+    "rating": 3
   },
   {
     "title": "Wild Horse Nine",
@@ -68,19 +82,5 @@
     "watchDate": "2026-10-16T00:00:00.000Z",
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/7/7/6/1/7761-boris-il-film-0-600-0-900-crop.jpg?v=afc5fb8677",
     "rating": 5
-  },
-  {
-    "title": "The Drama",
-    "link": "https://letterboxd.com/gianvittorio/film/the-drama/",
-    "watchDate": "2026-10-09T00:00:00.000Z",
-    "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/2/0/5/4/9/4/1205494-the-drama-0-600-0-900-crop.jpg?v=2320acafd5",
-    "rating": 2
-  },
-  {
-    "title": "Tutti gli uomini del deficiente",
-    "link": "https://letterboxd.com/gianvittorio/film/tutti-gli-uomini-del-deficiente/",
-    "watchDate": "2026-10-08T00:00:00.000Z",
-    "posterUrl": "https://a.ltrbxd.com/resized/film-poster/6/0/0/1/2/60012-tutti-gli-uomini-del-deficiente-0-600-0-900-crop.jpg?v=e3302a518e",
-    "rating": 4.5
   }
 ]
