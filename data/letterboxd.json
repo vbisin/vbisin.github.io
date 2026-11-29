@@ -1,5 +1,12 @@
 [
   {
+    "title": "Rome",
+    "link": "https://letterboxd.com/gianvittorio/film/rome-open-city/",
+    "watchDate": "2026-11-28T00:00:00.000Z",
+    "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/1/7/5/2/51752-rome-open-city-0-600-0-900-crop.jpg?v=5f373e3c23",
+    "rating": 5
+  },
+  {
     "title": "Climax",
     "link": "https://letterboxd.com/gianvittorio/film/climax-2018/1/",
     "watchDate": "2026-11-27T00:00:00.000Z",
@@ -75,12 +82,5 @@
     "watchDate": "2026-10-19T00:00:00.000Z",
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/1/9/4/1/51941-three-colours-white-0-600-0-900-crop.jpg?v=6dc7d13f7a",
     "rating": 4
-  },
-  {
-    "title": "Boris: The Film",
-    "link": "https://letterboxd.com/gianvittorio/film/boris-the-film/1/",
-    "watchDate": "2026-10-16T00:00:00.000Z",
-    "posterUrl": "https://a.ltrbxd.com/resized/film-poster/7/7/6/1/7761-boris-il-film-0-600-0-900-crop.jpg?v=afc5fb8677",
-    "rating": 5
   }
 ]
